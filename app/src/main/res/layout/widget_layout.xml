@@ -14,7 +14,7 @@
         android:contentDescription="Компас"
         android:src="@drawable/ic_compass" />
 
-    <View
+    <FrameLayout
         android:layout_width="1dp"
         android:layout_height="match_parent"
         android:layout_marginLeft="8dp"
@@ -85,7 +85,7 @@
             android:textStyle="bold" />
     </LinearLayout>
 
-    <View
+    <FrameLayout
         android:layout_width="1dp"
         android:layout_height="match_parent"
         android:layout_marginLeft="8dp"
