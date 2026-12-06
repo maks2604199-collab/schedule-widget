@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- внешнее и внутреннее кольцо -->
+    <path
+        android:pathData="M50,50 m-45,0 a45,45 0 1,0 90,0 a45,45 0 1,0 -90,0"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5" />
+    <path
+        android:pathData="M50,50 m-38,0 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0"
+        android:strokeColor="#99FFD700"
+        android:strokeWidth="0.8" />
+
+    <!-- деления сторон света -->
+    <path
+        android:pathData="M50,5 L50,12 M50,88 L50,95 M5,50 L12,50 M88,50 L95,50"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2" />
+
+    <!-- боковой ромб (восток-запад) -->
+    <path
+        android:pathData="M14,50 L50,43 L86,50 L50,57 Z"
+        android:strokeColor="#CCFFD700"
+        android:strokeWidth="1" />
+
+    <!-- стрелка: север золотой, юг серый -->
+    <path
+        android:pathData="M50,16 L58,50 L50,50 Z"
+        android:fillColor="#FFD700" />
+    <path
+        android:pathData="M50,84 L42,50 L50,50 Z"
+        android:fillColor="#888888" />
+    <path
+        android:pathData="M50,16 L58,50 L50,84 L42,50 Z"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.4" />
+
+    <!-- метка севера -->
+    <path
+        android:pathData="M50,0 L54,8 L46,8 Z"
+        android:fillColor="#FFD700" />
+
+    <!-- центр -->
+    <path
+        android:pathData="M50,50 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0"
+        android:fillColor="#1A1A1A"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.5" />
+</vector>
