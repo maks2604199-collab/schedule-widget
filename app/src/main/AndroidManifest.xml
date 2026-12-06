@@ -5,12 +5,13 @@
 
     <application
         android:allowBackup="true"
-        android:label="Расписание 8А"
+        android:label="HTML Виджет"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
 
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -18,7 +19,7 @@
         </activity>
 
         <receiver
-            android:name=".MyWidgetProvider"
+            android:name=".HtmlWidgetProvider"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
